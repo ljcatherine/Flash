@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Flash: Driver updater and PC health tool for Windows and Linux · Rust">
+<title>Flash</title>
+<rect width="1200" height="260" rx="14" fill="#0b1430"/>
+<rect x="0.5" y="0.5" width="1199" height="259" rx="14" fill="none" stroke="#1d3566"/>
+<g transform="translate(72 78)"><path d="M52 0 L6 70 H36 L22 120 L84 40 H52 Z" fill="#3b82f6"><animate attributeName="opacity" values="1;0.55;1" dur="2.4s" repeatCount="indefinite"/></path></g>
+<text x="196" y="122" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#e9edf7" letter-spacing="-1">Flash</text>
+<text x="198" y="160" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#8fa0c8">Driver updater and PC health tool for Windows and Linux · Rust</text>
+<g font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#8fa0c8"><text x="198" y="214">your drivers</text><text x="1036" y="214" text-anchor="end">up to date</text></g>
+<line x1="300" y1="209" x2="930" y2="209" stroke="#1d3566" stroke-width="2" stroke-linecap="round"/>
+<circle r="5" cx="300" cy="209" opacity="0" fill="#3b82f6"><animate attributeName="cx" values="300;930" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle r="5" cx="300" cy="209" opacity="0" fill="#3b82f6"><animate attributeName="cx" values="300;930" dur="2.4s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+<circle r="5" cx="300" cy="209" opacity="0" fill="#3b82f6"><animate attributeName="cx" values="300;930" dur="2.4s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="2.4s" begin="1.6s" repeatCount="indefinite"/></circle>
+</svg>

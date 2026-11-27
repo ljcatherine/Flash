@@ -1,20 +1,17 @@
 <div align="center">
 
-<img src="assets/flash.svg" width="112" alt="Flash lightning bolt icon">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-light.svg">
+  <img src="assets/readme/hero-light.svg" alt="Flash: Driver updater and PC health tool for Windows and Linux · Rust">
+</picture>
 
 # Flash
 
+[![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0B1430?style=flat-square&logo=windows&logoColor=9CBCFF&labelColor=070C18)](#install) [![Linux](https://img.shields.io/badge/Linux-x86__64%20%7C%20aarch64-0B1430?style=flat-square&logo=linux&logoColor=9CBCFF&labelColor=070C18)](#flash-for-linux) [![Rust stable](https://img.shields.io/badge/Rust-stable-0B1430?style=flat-square&logo=rust&logoColor=F1C07E&labelColor=070C18)](Cargo.toml) [![egui](https://img.shields.io/badge/UI-egui%200.31-0B1430?style=flat-square&labelColor=070C18)](src/main.rs) [![Sources](https://img.shields.io/badge/sources-4-0B1430?style=flat-square&labelColor=070C18)](#update-sources) [![Tools](https://img.shields.io/badge/tools-health%20%C2%B7%20bench%20%C2%B7%20clean%20%C2%B7%20monitor-0B1430?style=flat-square&labelColor=070C18)](#system-tools) [![Release 1.2.0](https://img.shields.io/badge/release-1.2.0-0B1430?style=flat-square&labelColor=070C18)](https://github.com/ljcatherine/Flash/releases/latest) [![License GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-0B1430?style=flat-square&labelColor=070C18)](LICENSE)
+
 **Every device, every driver, up to date.**<br>
 A driver updater and PC health tool for Windows and Linux in Rust: drivers from four sources, hardware health with a built-in hardware-error knowledge base, CPU/GPU/memory/disk benchmarks, storage cleanup and a live system monitor.
-
-[![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0B1430?style=flat-square&logo=windows&logoColor=9CBCFF&labelColor=070C18)](#install)
-[![Linux](https://img.shields.io/badge/Linux-x86__64%20%7C%20aarch64-0B1430?style=flat-square&logo=linux&logoColor=9CBCFF&labelColor=070C18)](#flash-for-linux)
-[![Rust stable](https://img.shields.io/badge/Rust-stable-0B1430?style=flat-square&logo=rust&logoColor=F1C07E&labelColor=070C18)](Cargo.toml)
-[![egui](https://img.shields.io/badge/UI-egui%200.31-0B1430?style=flat-square&labelColor=070C18)](src/main.rs)
-[![Sources](https://img.shields.io/badge/sources-4-0B1430?style=flat-square&labelColor=070C18)](#update-sources)
-[![Tools](https://img.shields.io/badge/tools-health%20%C2%B7%20bench%20%C2%B7%20clean%20%C2%B7%20monitor-0B1430?style=flat-square&labelColor=070C18)](#system-tools)
-[![Release 1.2.0](https://img.shields.io/badge/release-1.2.0-0B1430?style=flat-square&labelColor=070C18)](https://github.com/ljcatherine/Flash/releases/latest)
-[![License GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-0B1430?style=flat-square&labelColor=070C18)](LICENSE)
 
 [**flash.liamjc.dev**](https://flash.liamjc.dev) ·
 [**Download**](https://github.com/ljcatherine/Flash/releases/latest) ·
@@ -30,6 +27,19 @@ A driver updater and PC health tool for Windows and Linux in Rust: drivers from 
 </div>
 
 ---
+
+## Highlights
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/highlights-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/highlights-light.svg">
+  <img src="assets/readme/highlights-light.svg" alt="Flash at a glance: 4 driver sources; 4 system tools; 2 operating systems; SHA-256 verified downloads.">
+</picture>
+
+- **4 update sources** are searched for every device on the PC.
+- **4 built-in system tools:** device health, benchmarks, storage cleanup and a live monitor.
+- **2 operating systems:** Windows 10/11 x64 and Linux (x86_64 and aarch64).
+- **SHA-256 checked** against GitHub's published digest before an app update installs.
 
 ## What it does
 
