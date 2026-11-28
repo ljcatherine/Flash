@@ -202,25 +202,11 @@ Each source can be turned off on the Overview page. How Flash decides a driver c
 
 ## How it works
 
-```mermaid
-flowchart LR
-    subgraph APP["Flash (Rust · egui)"]
-        UI["GUI"]
-        BG["Background worker"]
-    end
-    WMI["WMI<br/>Win32_PnPEntity<br/>Win32_PnPSignedDriver"]
-    WU["Windows Update Agent"]
-    CAT["Microsoft Update Catalog<br/>catalog.update.microsoft.com"]
-    DS["Driver Store<br/>FileRepository"]
-    LF["Local folder"]
-    PNP["pnputil"]
-
-    UI -- "Scan / Install" --> BG
-    BG -- "devices + hardware IDs" --> WMI
-    BG -- "in parallel" --> WU & CAT & DS & LF
-    BG -- "install .inf" --> PNP
-    BG -- "results + live status" --> UI
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/architecture-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/architecture-light.svg">
+  <img src="assets/readme/architecture-light.svg" alt="Flash's GUI sends scan and install requests to a background worker. The worker reads devices and hardware IDs from WMI, searches Windows Update, the Microsoft Update Catalog, the Driver Store and a local folder in parallel, installs .inf files with pnputil, and sends results and live status back to the GUI.">
+</picture>
 
 Flash never uses third-party driver sites. Online drivers only come from Microsoft: Windows Update, or Catalog downloads from `*.windowsupdate.com` / `*.microsoft.com`.
 
