@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550" role="img" aria-label="Flash's GUI sends scan and install requests to a background worker. The worker reads devices and hardware IDs from WMI, searches Windows Update, the Microsoft Update Catalog, the Driver Store and a local folder in parallel, installs .inf files with pnputil, and sends results and live status back to the GUI.">
+<title>How Flash works</title>
+<rect width="1200" height="550" rx="14" fill="#f4f6fc"/>
+<rect x="0.5" y="0.5" width="1199" height="549" rx="14" fill="none" stroke="#d5dbee"/>
+<circle cx="48" cy="47" r="6" fill="#1d4ed8"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="64" y="52" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="1.5" fill="#55627f">FLASH · RUST · EGUI</text>
+<rect x="30" y="220" width="580" height="160" rx="12" fill="none" stroke="#d5dbee" stroke-width="1.5" stroke-dasharray="4 6"/>
+<text x="46" y="244" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#55627f">FLASH</text>
+<rect x="830" y="64" width="360" height="466" rx="12" fill="none" stroke="#d5dbee" stroke-width="1.5" stroke-dasharray="4 6"/>
+<text x="846" y="88" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#55627f">DEVICES, SOURCES, INSTALL</text>
+<path id="e0" d="M250 305 L390 305" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-opacity="0.45"/>
+<path id="e1" d="M390 327 L250 327" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-opacity="0.45"/>
+<path id="e2" d="M590 315 L725 315 L725 142 L860 142" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-opacity="0.45"/>
+<path id="e3" d="M590 315 L725 315 L725 210 L860 210" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-opacity="0.45"/>
+<path id="e4" d="M590 315 L725 315 L725 278 L860 278" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-opacity="0.45"/>
+<path id="e5" d="M590 315 L725 315 L725 346 L860 346" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-opacity="0.45"/>
+<path id="e6" d="M590 315 L725 315 L725 414 L860 414" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-opacity="0.45"/>
+<path id="e7" d="M590 315 L725 315 L725 482 L860 482" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-opacity="0.45"/>
+<rect x="50" y="280" width="200" height="70" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="150.0" y="312" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#0b1430">GUI</text>
+<text x="150.0" y="331" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#55627f">egui front end</text>
+<rect x="390" y="280" width="200" height="70" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="490.0" y="312" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#0b1430">Background worker</text>
+<text x="490.0" y="331" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#55627f">scans · installs</text>
+<rect x="860" y="116" width="300" height="52" rx="10" fill="#ffffff" stroke="#d5dbee" stroke-width="1.5"/>
+<text x="1010.0" y="139" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#0b1430">WMI</text>
+<text x="1010.0" y="158" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#55627f">Win32_PnPEntity · Win32_PnPSignedDriver</text>
+<rect x="860" y="184" width="300" height="52" rx="10" fill="#ffffff" stroke="#d5dbee" stroke-width="1.5"/>
+<text x="1010.0" y="215" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#0b1430">Windows Update Agent</text>
+<rect x="860" y="252" width="300" height="52" rx="10" fill="#ffffff" stroke="#d5dbee" stroke-width="1.5"/>
+<text x="1010.0" y="275" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#0b1430">Microsoft Update Catalog</text>
+<text x="1010.0" y="294" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#55627f">catalog.update.microsoft.com</text>
+<rect x="860" y="320" width="300" height="52" rx="10" fill="#ffffff" stroke="#d5dbee" stroke-width="1.5"/>
+<text x="1010.0" y="343" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#0b1430">Driver Store</text>
+<text x="1010.0" y="362" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#55627f">FileRepository</text>
+<rect x="860" y="388" width="300" height="52" rx="10" fill="#ffffff" stroke="#d5dbee" stroke-width="1.5"/>
+<text x="1010.0" y="419" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#0b1430">Local folder</text>
+<rect x="860" y="456" width="300" height="52" rx="10" fill="#ffffff" stroke="#d5dbee" stroke-width="1.5"/>
+<text x="1010.0" y="479" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#0b1430">pnputil</text>
+<text x="1010.0" y="498" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#55627f">installs the .inf</text>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="1.6s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e0"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="1.6s" begin="0.80s" repeatCount="indefinite" rotate="0"><mpath href="#e0"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="1.6s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e1"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="1.6s" begin="0.80s" repeatCount="indefinite" rotate="0"><mpath href="#e1"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="4.7s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e2"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="4.7s" begin="1.55s" repeatCount="indefinite" rotate="0"><mpath href="#e2"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="4.7s" begin="3.11s" repeatCount="indefinite" rotate="0"><mpath href="#e2"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="3.9s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e3"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="3.9s" begin="1.32s" repeatCount="indefinite" rotate="0"><mpath href="#e3"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="3.9s" begin="2.63s" repeatCount="indefinite" rotate="0"><mpath href="#e3"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="3.2s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e4"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="3.2s" begin="1.08s" repeatCount="indefinite" rotate="0"><mpath href="#e4"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="3.2s" begin="2.15s" repeatCount="indefinite" rotate="0"><mpath href="#e4"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="3.2s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e5"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="3.2s" begin="1.06s" repeatCount="indefinite" rotate="0"><mpath href="#e5"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="3.2s" begin="2.11s" repeatCount="indefinite" rotate="0"><mpath href="#e5"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="3.9s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e6"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="3.9s" begin="1.29s" repeatCount="indefinite" rotate="0"><mpath href="#e6"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="3.9s" begin="2.59s" repeatCount="indefinite" rotate="0"><mpath href="#e6"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="4.6s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e7"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="4.6s" begin="1.53s" repeatCount="indefinite" rotate="0"><mpath href="#e7"/></animateMotion></circle>
+<circle r="4.5" fill="#1d4ed8"><animateMotion dur="4.6s" begin="3.07s" repeatCount="indefinite" rotate="0"><mpath href="#e7"/></animateMotion></circle>
+<rect x="269.2" y="283" width="101.6" height="19" rx="6" fill="#f4f6fc"/>
+<text x="320" y="296" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1d4ed8">Scan / Install</text>
+<rect x="262.8" y="337" width="114.4" height="19" rx="6" fill="#f4f6fc"/>
+<text x="320" y="350" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1d4ed8">results + status</text>
+<rect x="729" y="125" width="88.8" height="19" rx="6" fill="#f4f6fc"/>
+<text x="735" y="138" text-anchor="start" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1d4ed8">hardware IDs</text>
+<rect x="729" y="465" width="88.8" height="19" rx="6" fill="#f4f6fc"/>
+<text x="735" y="478" text-anchor="start" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1d4ed8">install .inf</text>
+</svg>
